@@ -1,0 +1,11 @@
+# оригиналы игры и инструменты
+original/
+tools/
+Reduced_CSDK_*/
+pak01_*.vpk
+*.exe
+*.7z
+*.zip
+# бэкапы Blender
+*.blend1
+*.blend2
